@@ -1,6 +1,60 @@
 <!doctype html>
-<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101827"><title>AQUA | Get License Key</title><link rel="stylesheet" href="style. css"></head>
-<body><main class="shell"><div class="brand"><span class="mark">A</span><span>AQUA <small>LICENSE PORTAL</small></span></div>
-<section class="panel"><div class="eyebrow">SECURE LICENSE ACTIVATION</div><h1>Get your<br><span>AQUA license key</span></h1><p class="intro">Continue to the secure verification page to request your license key.</p>
-<div class="steps"><div><b>01</b><span>Continue to verification</span></div><div><b>02</b><span>Complete the security check</span></div><div><b>03</b><span>Generate and copy your key</span></div></div>
-<button id="continueBtn" type="button">Continue to Step <span aria-hidden="true">→</span></button><p id="status" class="status" role="status"></p><p class="note">Only continue if you opened this page from the official AQUA app.</p></section><footer>© <span id="year"></span> AQUA · License Management</footer></main><script src="config.js"></script><script src="app.js"></script></body></html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#071522">
+  <meta name="description" content="AQUA secure license activation portal.">
+  <title>AQUA | Secure License Portal</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/style.css">
+  <script src="config.js"></script>
+  <script src="assets/app.js" defer></script>
+</head>
+<body>
+  <div class="ambient ambient-one"></div><div class="ambient ambient-two"></div>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="AQUA home">
+      <span class="brand-mark"><span></span><span></span><span></span></span>
+      <span class="brand-name">AQUA<span class="brand-dot">.</span><small>LICENSE SYSTEM</small></span>
+    </a>
+    <div class="secure-label"><span class="pulse"></span> SECURE PORTAL</div>
+  </header>
+
+  <main class="shell">
+    <section class="hero">
+      <div class="eyebrow"><span class="eyebrow-line"></span> LICENSE ACTIVATION CENTER</div>
+      <h1>Your access.<br><span>Verified securely.</span></h1>
+      <p class="intro">Follow the secure activation process to request your AQUA license key and unlock your application.</p>
+
+      <section class="portal-card" aria-label="License activation steps">
+        <div class="card-top">
+          <div class="step-icon"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M7 10V7a5 5 0 0 1 10 0v3m-11 0h12a2 2 0 0 1 2 2v8H4v-8a2 2 0 0 1 2-2Zm6 4v3"/></svg></div>
+          <div><div class="card-kicker">STEP 01 <span>•</span> SECURE HANDOFF</div><h2>Continue to activation</h2></div>
+          <div class="step-number">01</div>
+        </div>
+        <p class="card-copy">You’re about to continue to the license verification stage. Keep this page open if you need to return.</p>
+        <div class="trust-row">
+          <span><i class="check">✓</i> Secure connection</span>
+          <span><i class="check">✓</i> Guided process</span>
+        </div>
+        <button id="continueBtn" class="continue-btn" type="button">
+          <span>Continue to Step</span>
+          <span class="arrow-circle"><svg viewBox="0 0 24 24"><path d="M5 12h14m-6-6 6 6-6 6"/></svg></span>
+        </button>
+        <p id="statusMessage" class="status-message" role="status" aria-live="polite"></p>
+        <div class="card-foot"><span class="tiny-lock">▣</span> Your activation journey is protected</div>
+      </section>
+
+      <div class="help-line"><span class="help-icon">?</span><span>Having trouble? Return to the AQUA app and try again.</span></div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© <span id="year"></span> AQUA LICENSE SYSTEM</span>
+    <span class="footer-right"><span class="footer-dot"></span> SYSTEM PORTAL</span>
+  </footer>
+</body>
+</html>

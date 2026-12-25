@@ -1,2 +1,4 @@
-/* Change WEBSITE2_URL later without rebuilding the APK. */
-window.AQUA_CONFIG = { WEBSITE2_URL: "https://YOUR-WEBSITE-2-URL.example" };
+// Set this to your Website 2 HTTPS address.
+window.AQUA_CONFIG = {
+  website2Url: "https://YOUR-WEBSITE-2-URL.example"
+};
